@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="jAyuOii-ZfqXBHaWlkKwQFCNVcBeef-GMsQyuPPWwW8" />
-<title>NoniFlow — Focus, Tasks &amp; Calendar Productivity App</title>
+<title>NoniFlow — Focus, Tasks, Notes &amp; Calendar Productivity App</title>
 <style>
   :root { --bg: #FAF9F6; --card: #FFFFFF; --text: #1F2328; --muted: #59636E; --border: #E6E4DD; --accent: #2F5D50; }
   body { margin: 0; padding: 40px 20px; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; }
@@ -13,6 +13,7 @@
   h1 { font-size: 32px; margin: 0 0 10px; letter-spacing: -0.02em; }
   .lead { font-size: 17px; color: var(--muted); margin: 0 0 28px; }
   h2 { font-size: 19px; margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  p { margin: 12px 0; }
   ul { padding-left: 22px; margin: 10px 0; }
   li { margin: 8px 0; }
   .links { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 18px; font-size: 15px; }
@@ -25,21 +26,35 @@
 <main>
   <span class="badge">Android Productivity App</span>
   <h1>NoniFlow</h1>
-  <p class="lead">NoniFlow is a distraction-free Android productivity application that brings together task management, structured note-taking, focus timers, and optional Google Calendar synchronization in one calm workspace.</p>
+  <p class="lead">NoniFlow is a distraction-free Android personal productivity application designed to help users organize daily tasks, take structured notes, run customizable focus timers, and optionally synchronize their schedules with Google Calendar in one calm, local-first workspace.</p>
 
-  <h2>Core Features</h2>
+  <h2>Application Purpose &amp; Core Features</h2>
+  <p>NoniFlow is built strictly as a personal time-management and study/work organization tool. Its core features operate locally on your Android device:</p>
   <ul>
-    <li><strong>Task &amp; Daily Planning:</strong> Organize daily tasks, priorities, and schedules with fast, local-first storage.</li>
-    <li><strong>Notes &amp; Quick Capture:</strong> Keep personal notes organized alongside your daily workflow.</li>
-    <li><strong>Focus Sessions:</strong> Stay on track with customizable focus and break timers.</li>
-    <li><strong>Optional Google Calendar Sync:</strong> Connect your Google Account to view, create, and update your calendar events directly within NoniFlow.</li>
+    <li><strong>Task &amp; Daily Planning:</strong> Create, prioritize, and track daily tasks, deadlines, and recurring schedules with fast local-first storage.</li>
+    <li><strong>Structured Notes &amp; Study Workspace:</strong> Write and organize personal text notes and quick math calculations alongside your daily plan.</li>
+    <li><strong>Focus &amp; Pomodoro Sessions:</strong> Stay on track with customizable focus and break timers, session reminders, and local productivity statistics.</li>
+    <li><strong>Optional Google Calendar Synchronization:</strong> Connect your Google Account to view, create, update, and manage your Google Calendar events directly inside NoniFlow's schedule view.</li>
   </ul>
 
-  <h2>How NoniFlow Uses Google User Data</h2>
-  <p>Google Calendar integration is completely optional. When enabled, NoniFlow accesses Google Calendar solely to display and synchronize your events inside the app on your device. NoniFlow does not transmit your calendar data to developer servers, does not sell user data, and complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a> (including Limited Use requirements).</p>
+  <h2>How NoniFlow Uses Google Calendar &amp; User Data</h2>
+  <p>Google Calendar integration is completely optional; all other features work without signing in. When you choose to connect your Google Account, NoniFlow requests the <code>https://www.googleapis.com/auth/calendar</code> scope solely to display your calendar events and let you create, edit, or delete events from within the app.</p>
+  <ul>
+    <li><strong>Direct Device-to-Google Communication:</strong> Calendar data is transmitted directly between your device and Google APIs over HTTPS. NoniFlow has no developer-operated backend servers and does not store your calendar data externally.</li>
+    <li><strong>No Selling, Ads, or Third-Party Sharing:</strong> NoniFlow never sells, rents, or transfers Google user data to third parties, advertisers, or data brokers.</li>
+  </ul>
+
+  <h2>Google APIs Terms of Service &amp; Compliance</h2>
+  <p>NoniFlow complies with the <a href="https://developers.google.com/terms" target="_blank" rel="noopener">Google APIs Terms of Service</a> and the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements:</p>
+  <ul>
+    <li>NoniFlow does <strong>not</strong> use Google APIs or Google user data to train, fine-tune, or develop generalized AI or machine learning models.</li>
+    <li>NoniFlow is a text-based productivity, task, and calendar utility; it does <strong>not</strong> generate, process, host, or distribute images or AI-generated content of any kind, including AI-generated Non-Consensual Intimate Imagery (AI NCII).</li>
+    <li>You can disconnect Google Calendar at any time inside NoniFlow or revoke access via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>.</li>
+  </ul>
 
   <div class="links">
     <a href="./privacy.html">Privacy Policy</a>
+    <a href="./account-deletion.html">Account &amp; Data Deletion</a>
     <a href="mailto:geveromer2005@gmail.com">Support: geveromer2005@gmail.com</a>
   </div>
 
